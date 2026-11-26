@@ -1,0 +1,6 @@
+{
+  "name": "AetherSky",
+  "description": "Real-time AR stargazing chart and celestial guide for amateur astronomers to identify stars, constellations, planets, and deep-sky objects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
